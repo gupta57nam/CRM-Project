@@ -1,0 +1,22 @@
+<suite name="Suite" parallel="tests">
+	<test name="Test1" parallel="tests">
+		<parameter name="browser" value="chrome"></parameter>
+		<classes>
+			<class name="testNgExtra.demo6" />
+		</classes>
+	</test>
+
+	<test name="Test2" parallel="tests">
+		<parameter name="browser" value="firefox"></parameter>
+		<classes>
+			<class name="testNgExtra.demo7" />
+		</classes>
+	</test>
+
+	<test name="Test3" parallel="tests">
+		<parameter name="browser" value="edge"></parameter>
+		<classes>
+			<class name="testNgExtra.demo8" />
+		</classes>
+	</test>
+</suite>
